@@ -1,0 +1,3 @@
+# Archived: convert_svg_to_gif.sh
+# Original conversion script archived here. Use tools/README_puppeteer.md for alternatives.
+# ...existing archived content...

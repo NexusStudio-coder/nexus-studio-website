@@ -1,0 +1,3 @@
+// Archived: convert_svg_puppeteer.js
+// Original puppeteer script archived here. See tools/README_puppeteer.md for instructions.
+// ...existing archived content...

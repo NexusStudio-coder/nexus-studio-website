@@ -1,0 +1,14 @@
+{
+  "name": "nexus-studio-website",
+  "version": "1.0.0",
+  "description": "Static site for Nexus Studio",
+  "scripts": {
+    "build:css": "cleancss -o css/style.min.css css/style.css",
+    "build": "npm run build:css",
+    "images:optimize": "node tools/optimize-images.js"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^2.0.0",
+    "sharp": "^0.32.1"
+  }
+}

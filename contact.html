@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Nexus Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-transition">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <header>
+      <nav class="container nav-row">
+        <a class="logo" href="index.html">
+          <video class="logo-video" autoplay muted loop playsinline>
+            <source src="images/logo-video.mp4" type="video/mp4">
+          </video>
+          <img src="images/logo.png" alt="Логотип Nexus Studio" class="logo-img" onerror="this.style.display='none'">
+          <span class="site-title">Nexus Studio</span>
+        </a>
+         <ul id="main-nav" class="main-nav">
+         <li><a href="index.html">Головна</a></li>
+         <li><a href="services.html">Послуги</a></li>
+         <li><a href="about.html">Про нас</a></li>
+         <li><a href="cases.html">Кейси</a></li>
+         <li><a href="contact.html">Контакти</a></li>
+       </ul>
+       <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+     </nav>
+   </header>
+
+    <main class="container-compact">
+    <section class="container">
+      <h1>Контакти</h1>
+      <p>Ми починаємо з стратегічної сесії. Після її завершення ми даємо точну оцінку термінів і вартості.</p>
+
+      <div class="card">
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="visually-hidden"><label>Якщо ви людина, залиште поле порожнім<input name="bot-field"></label></p>
+
+          <label for="name">Ім'я</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message">Коротко про проєкт</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button type="submit" class="button">Надіслати</button>
+        </form>
+      </div>
+
+      <div style="margin-top:18px">
+        <p><strong>Email:</strong> <a href="mailto:info@nexus-studio.com">info@nexus-studio.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="#">Nexus Studio</a></p>
+      </div>
+
+    </section>
+  </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Nexus Studio</p>
+        </div>
+    </footer>
+    <script src="js/check-assets.js" defer></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

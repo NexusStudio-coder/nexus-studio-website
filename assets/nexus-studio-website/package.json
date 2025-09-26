@@ -1,0 +1,25 @@
+{
+  "name": "nexus-studio-website",
+  "version": "1.0.0",
+  "description": "A unique website showcasing the elegance of space-themed design.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'",
+    "test": "echo 'No tests defined.'"
+  },
+  "keywords": [
+    "website",
+    "space",
+    "design",
+    "elegance"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "jquery": "^3.6.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

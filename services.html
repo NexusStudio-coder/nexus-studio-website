@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Studio | Послуги</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-transition">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <header>
+      <nav class="container nav-row">
+        <a class="logo" href="index.html">
+          <img src="images/logo.png" alt="Логотип Nexus Studio" class="logo-img" onerror="this.style.display='none'">
+          <span class="site-title">Nexus Studio</span>
+        </a>
+         <ul id="main-nav" class="main-nav">
+         <li><a href="index.html">Головна</a></li>
+         <li><a href="services.html">Послуги</a></li>
+         <li><a href="about.html">Про нас</a></li>
+         <li><a href="cases.html">Кейси</a></li>
+         <li><a href="contact.html">Контакти</a></li>
+       </ul>
+       <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+     </nav>
+   </header>
+
+    <main class="container-compact">
+    <section class="container">
+      <h1>Послуги</h1>
+      <p>Ми пропонуємо три ключові напрямки, що охоплюють усі потреби сучасного бізнесу.</p>
+
+      <div class="services-grid">
+        <div id="digital" class="card service-card">
+          <h3>DIGITAL FOUNDATION</h3>
+          <p>Розробка інноваційних сайтів на Webflow та Web-App рішень. Інструмент для залучення інвестицій і клієнтів.</p>
+          <a class="button" href="services.html#digital">Детальніше</a>
+        </div>
+        <div id="acceleration" class="card service-card">
+          <h3>BUSINESS ACCELERATION</h3>
+          <p>AI-автоматизація бізнес-процесів, CRM-інтеграції, боти, інтелектуальний маркетинг.</p>
+          <a class="button" href="services.html#acceleration">Детальніше</a>
+        </div>
+        <div id="partnership" class="card service-card">
+          <h3>STRATEGIC PARTNERSHIP</h3>
+          <p>Бізнес-аналіз, стратегія та пакети підтримки з гарантією.</p>
+          <a class="button" href="services.html#partnership">Детальніше</a>
+        </div>
+      </div>
+
+      <h2 style="margin-top:32px">Орієнтовні терміни</h2>
+      <div class="card">
+        <table style="width:100%;border-collapse:collapse">
+          <thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--border-color)">Тип проєкту</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--border-color)">Терміни</th></tr></thead>
+          <tbody>
+            <tr><td style="padding:8px;border-bottom:1px solid var(--border-color)">Лендінг</td><td style="padding:8px;border-bottom:1px solid var(--border-color)">2-3 тижні</td></tr>
+            <tr><td style="padding:8px;border-bottom:1px solid var(--border-color)">Корпоративний сайт</td><td style="padding:8px;border-bottom:1px solid var(--border-color)">4-6 тижнів</td></tr>
+            <tr><td style="padding:8px;border-bottom:1px solid var(--border-color)">Сайт з CMS</td><td style="padding:8px;border-bottom:1px solid var(--border-color)">6-10 тижнів</td></tr>
+            <tr><td style="padding:8px;border-bottom:1px solid var(--border-color)">Web-App</td><td style="padding:8px;border-bottom:1px solid var(--border-color)">8-14 тижнів</td></tr>
+            <tr><td style="padding:8px">AI-проєкт</td><td style="padding:8px">3-5 тижнів</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Nexus Studio</p>
+        </div>
+    </footer>
+    <script src="js/check-assets.js" defer></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

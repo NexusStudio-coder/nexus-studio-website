@@ -1,0 +1,51 @@
+{
+    "siteTitle": "Nexus Studio",
+    "description": "A unique platform showcasing innovative projects and services.",
+    "heroSection": {
+        "title": "Welcome to Nexus Studio",
+        "subtitle": "Where creativity meets technology."
+    },
+    "services": [
+        {
+            "title": "Web Development",
+            "description": "Building responsive and engaging websites tailored to your needs.",
+            "icon": "assets/svgs/web-development.svg"
+        },
+        {
+            "title": "Graphic Design",
+            "description": "Creating stunning visuals that communicate your brand's message.",
+            "icon": "assets/svgs/graphic-design.svg"
+        },
+        {
+            "title": "Digital Marketing",
+            "description": "Helping you reach your audience through effective online strategies.",
+            "icon": "assets/svgs/digital-marketing.svg"
+        }
+    ],
+    "about": {
+        "title": "About Us",
+        "content": "Nexus Studio is dedicated to delivering high-quality digital solutions that empower businesses and individuals."
+    },
+    "contact": {
+        "email": "info@nexusstudio.com",
+        "phone": "+1234567890",
+        "address": "123 Nexus St, Creativity City, CA"
+    },
+    "footer": {
+        "copyright": "© 2023 Nexus Studio. All rights reserved.",
+        "socialLinks": [
+            {
+                "platform": "Facebook",
+                "url": "https://facebook.com/nexusstudio"
+            },
+            {
+                "platform": "Twitter",
+                "url": "https://twitter.com/nexusstudio"
+            },
+            {
+                "platform": "Instagram",
+                "url": "https://instagram.com/nexusstudio"
+            }
+        ]
+    }
+}
