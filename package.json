@@ -8,7 +8,7 @@
     "images:optimize": "node tools/optimize-images.js"
   },
   "devDependencies": {
-    "clean-css-cli": "^2.0.0",
+    "clean-css-cli": "^5.6.3",
     "sharp": "^0.32.1"
   }
 }
